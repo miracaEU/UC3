@@ -12,6 +12,13 @@ dependencies:
   - black
   - ruff
   - ipykernel
+  # - git
+  - pip
   - pip:
       - "-e ."
-      - git+https://github.com/miracaEU/miraca-book.git
+      - tqdm
+      - rtree
+      - rasterstats
+      - contextily
+      - ema_workbench
+      # - git+https://github.com/miracaEU/miraca-book.git
