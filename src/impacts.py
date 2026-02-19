@@ -17,7 +17,10 @@ def load_voll_data(voll_path=None):
         tuple: (bg_to_group_map, consumption_per_sqm, voll_per_sqm, lu_voll_data, lu_cat_dict, lu_consumpt_dict, lu_voll_dict)
     """
     if voll_path is None:
-        voll_path = Path("C:/repos/powerpath/data/land_use/voll_lu.csv")
+        cur_path = Path(__file__).parent
+        d_path = cur_path.parent / 'data' 
+        voll_path = d_path / 'land_use' / 'voll_lu.csv'
+        print(f"Loading VOLL data from: {voll_path}")
     
     # Load VOLL data from CSV
     lu_voll_data = pd.read_csv(voll_path, sep=None, engine='python')
