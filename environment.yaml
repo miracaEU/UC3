@@ -20,5 +20,5 @@ dependencies:
       - rtree
       - rasterstats
       - contextily
-      - ema_workbench
+      - ema_workbench==2.5.3
       # - git+https://github.com/miracaEU/miraca-book.git
